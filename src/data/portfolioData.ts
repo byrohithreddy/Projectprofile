@@ -54,7 +54,7 @@ export const PROJECTS: Project[] = [
   {
     title: 'Free Payment Interface',
     github: 'https://github.com/byrohithreddy/Free-pi',
-    live: 'https://free-pi.pages.dev/',
+    live: 'https://free-pi.rohith2005hyd.workers.dev/',
     desc: 'Free, developer-friendly UPI orchestration for Indian merchants with zero transaction fees. Fast-tracked payment verification and collection system.',
     tags: ['React', 'Node.js', 'FinTech', 'Full-Stack'],
     image: PIImg,
