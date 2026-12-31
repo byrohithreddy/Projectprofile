@@ -26,7 +26,7 @@ import vscodeImg from '../assets/skills/vscode.png';
 export const GITHUB_USERNAME = 'byrohithreddy';
 export const EMAIL_ADDRESS = 'rohith2005hyd@gmail.com';
 export const RESUME_URL = resumePdf;
-export const LINKEDIN_URL = 'https://www.linkedin.com/in/mushkerohithreddy';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/byrohithreddy/';
 export const GITHUB_URL = 'https://github.com/byrohithreddy';
 
 export interface Project {
@@ -44,7 +44,7 @@ export const PROJECTS: Project[] = [
     {
     title: 'Institutional Recruitment & Operations Network',
     github: 'https://github.com/byrohithreddy/I-R-O-N.git',
-    live: 'https://iron-recruitment.pages.dev/',
+    live: 'https://iron-core.pages.dev/',
     desc: 'I.R.O.N. (Institutional Recruitment & Operations Network) v2.0 is an enterprise-grade campus placement operations platform built for Training & Placement Officers (TPO), Student Coordinators, Corporate Recruiters (HR), and Students.',
     tags: ['React', 'Node.js', 'Full-Stack'],
     image: IRONImg,
@@ -54,7 +54,7 @@ export const PROJECTS: Project[] = [
   {
     title: 'Free Payment Interface',
     github: 'https://github.com/byrohithreddy/Free-pi',
-    live: 'https://free-pi.rohith2005hyd.workers.dev/',
+    live: 'https://free-pi.pages.dev/',
     desc: 'Free, developer-friendly UPI orchestration for Indian merchants with zero transaction fees. Fast-tracked payment verification and collection system.',
     tags: ['React', 'Node.js', 'FinTech', 'Full-Stack'],
     image: PIImg,
