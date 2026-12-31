@@ -26,7 +26,7 @@ import vscodeImg from '../assets/skills/vscode.png';
 export const GITHUB_USERNAME = 'byrohithreddy';
 export const EMAIL_ADDRESS = 'rohith2005hyd@gmail.com';
 export const RESUME_URL = resumePdf;
-export const LINKEDIN_URL = 'https://www.linkedin.com/in/byrohithreddy/';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/mushkerohithreddy/';
 export const GITHUB_URL = 'https://github.com/byrohithreddy';
 
 export interface Project {
